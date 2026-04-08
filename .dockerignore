@@ -1,0 +1,8 @@
+.git/
+*.md
+.env*
+*.log
+tmp/
+test/
+tests/
+docs/
